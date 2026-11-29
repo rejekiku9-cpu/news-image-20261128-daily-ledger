@@ -1,5 +1,9 @@
 # The Daily Ledger — 28 November 2026
 
+![Competition](https://make.fun/badge/news-image-20261128.svg)
+![Rank](https://make.fun/badge/news-image-20261128/rejekiku9-cpu/news-image-20261128-daily-ledger/rank.svg)
+![Reward](https://make.fun/badge/news-image-20261128/rejekiku9-cpu/news-image-20261128-daily-ledger/reward.svg)
+
 A make.fun bounty entry for **news-image-20261128**: *sum up 28 November's world
 news in one image.*
 
